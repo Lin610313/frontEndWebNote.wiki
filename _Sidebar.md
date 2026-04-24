@@ -20,7 +20,7 @@
 *[4-3](f4-3.md)
 *[4-4](f4-4.md)
 
-## [JavaScript 進階觀念與應用](https://github.com/Lin610313/frontEndWebNote/wiki/5JavaScript-%E9%80%B2%E9%9A%8E%E8%A7%80%E5%BF%B5%E8%88%87%E6%87%89%E7%94%A8)
+## [5JavaScript 進階觀念與應用](https://github.com/Lin610313/frontEndWebNote/wiki/5JavaScript-%E9%80%B2%E9%9A%8E%E8%A7%80%E5%BF%B5%E8%88%87%E6%87%89%E7%94%A8)
 
 *[5-1](f5-1.md)
 *[5-2](f5-2.md)
