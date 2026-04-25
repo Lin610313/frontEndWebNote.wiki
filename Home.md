@@ -1,7 +1,7 @@
 # 網頁前端學習筆記
 
 ## [1前端網頁基本概念](https://github.com/Lin610313/frontEndWebNote/wiki#%E7%B6%B2%E9%A0%81%E5%89%8D%E7%AB%AF%E5%AD%B8%E7%BF%92%E7%AD%86%E8%A8%98)
-*[1-1](f1-1.md)
+*[前端基本概念筆記](f1-1.md)
 
 *[1-1前端網頁基本概念.pdf](https://github.com/Lin610313/frontEndWebNote/blob/main/%E5%89%8D%E7%AB%AF%E7%B6%B2%E9%A0%81%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5.pdf)
 
