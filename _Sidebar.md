@@ -4,6 +4,8 @@
 
 *[Html、CSS基礎概念介紹筆記](f1-2.md)
 
+*[Html快捷標籤使用](f1-3.md)
+
 ## [2Html與CSS應用實作](https://github.com/Lin610313/frontEndWebNote/wiki/2Html%E8%88%87CSS%E6%87%89%E7%94%A8%E5%AF%A6%E4%BD%9C)
 
 *[2-1](f2-1.md)
