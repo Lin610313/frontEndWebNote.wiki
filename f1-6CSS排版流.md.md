@@ -1,18 +1,14 @@
 # 《CSS排版流》
 
-查找項目:`ctrl+f `
-
+查找項目:`ctrl+f `   
 使用中文的編碼宣告:`@charset "utf-8"; `
 
 ## 文件開頭說明
 
-- Page name (檔案名稱)
-    
-- Copyright 2020(著作權)
-    
-- Author(作者)
-    
-- Licensed(遵守什麼規範)
+- Page name (檔案名稱)     
+- Copyright 2020(著作權)     
+- Author(作者)      
+- Licensed(遵守什麼規範)  
     
 ###  Content
 ```
