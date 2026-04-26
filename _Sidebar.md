@@ -19,7 +19,7 @@
 *[3-1](f3-1.md)
 *[3-2](f3-2.md)
 
-## [4JavaScript 基礎觀念與應用](4JavaScript 基礎觀念與應用.md)
+## [4JavaScript 基礎觀念與應用](https://github.com/Lin610313/frontEndWebNote/wiki/4JavaScript-%E5%9F%BA%E7%A4%8E%E8%A7%80%E5%BF%B5%E8%88%87%E6%87%89%E7%94%A8)
 
 *[4-1](f4-1.md)
 *[4-2](f4-2.md)
