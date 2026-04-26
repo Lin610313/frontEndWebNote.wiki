@@ -12,10 +12,11 @@
 `#id `        ID 選擇器  
 
 ## Globel全域選擇器
-
-`*{ box-sizing: border-box;`  
-    `border:1px solid #000;`  
-`}`   
+```
+*{ box-sizing: border-box; 
+    border:1px solid #000;  
+}   
+```
 ( ` * ` 表示選取所有標籤)
 
 
