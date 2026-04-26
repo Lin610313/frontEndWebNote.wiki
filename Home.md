@@ -13,7 +13,7 @@
 
 ## [2Html與CSS應用實作](https://github.com/Lin610313/frontEndWebNote/wiki/2Html%E8%88%87CSS%E6%87%89%E7%94%A8%E5%AF%A6%E4%BD%9C)
 
-*[2-1Html、CSS基礎概念訓練01-盒模型篇](f2-1盒模型.md)
+*[2-1Html、CSS基礎概念訓練01-盒模型篇](f2‐1盒模型.md)  
 *[2-2](f2-2.md)
 *[2-3](f2-3.md)
 *[2-4](f2-4.md)
