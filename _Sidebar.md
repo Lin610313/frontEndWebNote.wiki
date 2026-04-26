@@ -6,7 +6,7 @@
 *[HTML.CSS排版 COL.ROW切版樣式](f1‐4HTML_CSS排版COL_ROW切版樣式.md)  
 *[CSS樣式使用基礎概念介紹](f1‐5CSS樣式使用基礎概念介紹.md)  
 *[CSS排版流](f1-6CSS排版流.md)  
-*[CSS Row-collapseROW塌陷去除中間間隔](CSSRow-collapseROW.md)
+*[CSS Row-collapseROW塌陷去除中間間隔](f1-7CSSRow-collapseROW.md)
 
 ## [2Html與CSS應用實作](https://github.com/Lin610313/frontEndWebNote/wiki/2Html%E8%88%87CSS%E6%87%89%E7%94%A8%E5%AF%A6%E4%BD%9C)
 
