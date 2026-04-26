@@ -44,5 +44,7 @@ box-shadow: x座標 y座標 模糊值 擴散值 顏色; (陰影)
 box-sizing:border-box; (寬度高度、內容區域、內距、邊界)  
 
 
-[《小元件Thumbnail-2-4Background屬性》切版起手式]
-[[overflow - 《CSS 2-1.1 盒模型》]
+
+### 相關內容
+[《小元件Thumbnail-2-4Background屬性》切版起手式]  
+[overflow - 《CSS 2-1.1 盒模型》]
