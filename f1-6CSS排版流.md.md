@@ -30,12 +30,13 @@
        Globel 全域
 \* ------------------------- */
 ```
-
+```
 *{ box-sizing: border-box; position: relative; }  
 html,body{ font-family: '微軟正黑體', arial; }   
 h1,h2,h3,h4,h5,h6,p{ margin: 0; }   
 ul{ margin: 0; padding: 0; list-style: none; }
 a{ text-decoration: none; color: #333; }
+```
 
 ### Layout col,row
 ```
@@ -69,7 +70,7 @@ ex:    ` .btn{ }`    `.navber{ }`    `.navber  .btn{ }`
 /* menu-toggle*/ .  
 /* close-btn */  
 /* jumbotron */  
-
+```
 /* about-preview */   
 @media screen and (max-width: 768px){   
 .about-preview{ margin-bottom: 48px; } }    
@@ -93,6 +94,7 @@ ex:    ` .btn{ }`    `.navber{ }`    `.navber  .btn{ }`
 /* menu-list */   
 /* contact-info */   
 /* footer */   
+```
 
 ###  Pages
 ```
