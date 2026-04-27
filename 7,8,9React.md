@@ -3,8 +3,8 @@
 *[7-3React 元件實作](f7-3React元件實作.md)  
 *[7-4Styled Component 實作元件樣式](f7-4StyledComponent實作元件樣式.md)  
 *[7-5React Router 路由處理](f7-5ReactRouter路由處理.md)  
-*[7-6React 切版實戰（上）](f7-6React 切版實戰上.md)  
-*[7-7React 切版實戰（下）](f7-7React 切版實戰下.md)  
+*[7-6React 切版實戰（上）](f7-6React切版實戰上.md)  
+*[7-7React 切版實戰（下）](f7-7React切版實戰下.md)  
 
 *[8-1React 狀態管理與實作](f8-1React狀態管理與實作.md)  
 *[8-2Use Effect](f8-2UseEffect.md)  
