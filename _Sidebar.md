@@ -19,7 +19,8 @@
 ## [3切版響應式設計 RWD](https://github.com/Lin610313/frontEndWebNote/wiki/3%E5%88%87%E7%89%88%E9%9F%BF%E6%87%89%E5%BC%8F%E8%A8%AD%E8%A8%88#3%E5%88%87%E7%89%88%E9%9F%BF%E6%87%89%E5%BC%8F%E8%A8%AD%E8%A8%88)
 
 *[3-1單頁式網頁切版概念與基礎入門](f3-1單頁式網頁切版概念與基礎入門.md)  
-*[3-2帶你了解響應式網頁實作與應用](f3-2帶你了解響應式網頁實作與應用.md)
+*[3-2帶你了解響應式網頁實作與應用](f3-2帶你了解響應式網頁實作與應用.md)  
+*[關於RWD-@media的其他](關於RWD-@media的其他.md)
 
 ## [4JavaScript 基礎觀念與應用](https://github.com/Lin610313/frontEndWebNote/wiki/4JavaScript-%E5%9F%BA%E7%A4%8E%E8%A7%80%E5%BF%B5%E8%88%87%E6%87%89%E7%94%A8)
 
