@@ -7,3 +7,8 @@
 [《CSS Flex彈性排版 》]  
 
 
+第8章
+### 排版（Prettier + ESLint + 自動修復）
+[Prettier 套件 - 自動整理程式碼格式](https://hackmd.io/@Heidi-Liu/note-prettier)
+[Prettier](https://israynotarray.com/javascript/20231031/1586150719/)
+
