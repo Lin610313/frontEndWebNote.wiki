@@ -32,6 +32,7 @@
 *[4-2JavaScript 的常用方法](f4-2JavaScript的常用方法.md)  
 *[4-3JS條件判斷與實際應用](f4-3JS條件判斷與實際應用.md)  
 *[4-4JS迴圈撰寫與實際應用](f4-4JS迴圈撰寫與實際應用.md)  
+*[JavaScript JS 常見命名縮寫](JS常見命名縮寫.md)
 
 ## [5JavaScript 進階觀念與應用](https://github.com/Lin610313/frontEndWebNote/wiki/5JavaScript-%E9%80%B2%E9%9A%8E%E8%A7%80%E5%BF%B5%E8%88%87%E6%87%89%E7%94%A8)
 
