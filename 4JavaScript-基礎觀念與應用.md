@@ -2,3 +2,4 @@
 *[4-2JavaScript 的常用方法](f4-2JavaScript的常用方法.md)  
 *[4-3JS條件判斷與實際應用](f4-3JS條件判斷與實際應用.md)  
 *[4-4JS迴圈撰寫與實際應用](f4-4JS迴圈撰寫與實際應用.md)  
+*[JavaScript JS 常見命名縮寫](JS常見命名縮寫.md)
