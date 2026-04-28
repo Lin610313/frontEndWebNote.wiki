@@ -104,3 +104,30 @@ git commit  :  沒寫的話會全部打包成一個版本
 
 **要切換分支必須當前分支都 commit 才可以切換， git status 不能有檔案**
 **但如果還沒設計完又必須要切到別的分支的話，就會用到暫存**
+
+
+
+
+
+# 《JavaScript 5-6.9 遠端操作及Github介紹》建立一個遠端git repository 多人合作開發
+## origin遠端
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/be871395-fffc-479b-b6f6-6eb40e884778" />
+
+
+# Git push &&  pull
+
+到 Github 的 code 然後 clone 網址    
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/ca5190b1-0056-4988-8625-9509fbd8a180" />
+
+在git bash裡面 輸入git clone複製的網址    
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/fc6e038e-1b1a-48ba-9083-766f81433444" />
+
+Git 的 issues 會寫下專案開發那些新功能，或是解決了什麼問題都會寫在 issues
+
+## fork「把整個專案複製一份到你自己的帳號底下」直接點擊就可以了
+
+如果想要貢獻一個專案的話，可以先fork一部分內容到自己的介面去做開發，寫完之後覺得內容可以加入他的官方版本的話，
+可以提出 Pull request (在git的head的地方)，如果對方審核通過，就會加入你的修改內容
+
+## 在 commit message 加入 # 數字 會有超連結的動作，進入 Pull request 裡面，方便查看對話及內容
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/f852a1bd-6781-4e1f-8fef-e889fff19a4b" />
