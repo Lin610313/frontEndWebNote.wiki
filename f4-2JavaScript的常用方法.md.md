@@ -187,5 +187,13 @@ console. log (loveMovies == favoriteMovies)   (true)
 
 
 
+# 《JavaScript 4-2.4常用的 Object 方法 Console》(library)
+
+儘量使用console. log(employee.address.postCode)點的寫法，用中括號的比較不方便    
+<img width="450" height="auto" alt="image" src="https://github.com/user-attachments/assets/cfcaac43-3053-4c34-9bc2-e3daf0787e51" />
+
+const可以更改object裡面的值，但不能整個換掉，let可以    
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/d753deac-64f1-4693-b331-9a52adb16f45" />
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/409b55a3-13f9-4c73-87dc-eb46e226ed21" />
 
 
