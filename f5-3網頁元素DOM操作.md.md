@@ -49,3 +49,209 @@ data-value 裡的數字 = 給 JS 用的自訂資料，意思完全由你決定
 <img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/7d774642-47ff-4358-88db-da2a52bd56f0" />
 
 
+
+
+# 《JavaScript 5-3.2 網頁元素 DOM 操作 存取 DOM 元素》選取(程式碼)
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/b25728a5-3de1-4fdb-b3cf-01ca74486f63" />
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/e3fe9755-19d5-420a-a957-ae7b1016decf" />
+
+
+## 選擇器的規則
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/7282c50b-f54c-47bc-bea7-f1a0a95728af" />
+
+### 'rule1 rule2'（後代選擇器）
+
+`document.querySelector('.container .item')`   
+在` .container `裡面的` .item`（不管第幾層）  
+✔ 會選到：item1、item2、item3   
+**但 querySelector 只拿第一個**  
+
+### 'rule1, rule2'（或 OR）
+
+`document.querySelector('.item1, .item2')`  
+item1 或 item2  
+✔ 會選到：item1（第一個符合的） 
+
+### 'rule1rule2'（同時擁有兩個 class） 
+
+`document.querySelector('.item.item1')`  
+同時有 item 和 item1 的元素    
+✔ 只會選到：item1    
+⚠️ 中間 沒有空格
+
+### 'rule1 > rule2'（直接子層）
+
+`document.querySelector('.container > .item')`   
+container 的「第一層小孩」item  
+✔ 會選到：item1、item2、item3   
+⚠️ 如果中間再包一層 div，就選不到了
+
+### 'rule1 + rule2'（下一個兄弟）
+
+`document.querySelector('.item1 + .item')`  
+緊接在 item1 後面的 item  
+✔ 會選到：item2   
+❌ 不會選 item3  
+
+### 'rule1 ~ rule2'（後面所有兄弟）
+
+`document.querySelector('.item1 ~ .item')`  
+item1 後面「所有」item   
+✔ 會選到：item2、item3  
+
+<img width="350" height="auto" alt="image" src="https://github.com/user-attachments/assets/8ec56426-bc78-494f-8494-30b00f8603ba" />
+
+## 程式碼
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/aca2c5c1-cb00-4936-86bb-4d14e0cee7f5" />
+
+
+
+# 《JavaScript 5-3.3 網頁元素 DOM 操作 存取 DOM 元素》
+
+### 主要使用 `parenNode,children` 的上下關係節點,其他周遭節點都使用`querySelector`
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/3093b109-f865-40bc-b360-4c9f60115c28" />
+
+## children v.s. childrenNode
+
+`childrenNode`會連文字一起選取進來   
+連Task(div裡面細項的文字)都會單獨做一個node來處理
+
+## Node v.s. Element
+
+Node會連中間的文字(task1)都選取進來   
+`<div class="item__child item1">task1</div>`
+
+Element的話是整條都是`<div class="item__child item1">task1</div>`
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/e5292621-4682-46c7-aad3-ccb5b27e5e6b" />
+
+## 程式碼
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/111c38cc-ed2a-4bee-8b7d-7d1e1b70c8e1" />
+
+
+
+# 《JavaScript 5-3.4 網頁元素 DOM 操作 調整 DOM 元素》 記帳小程式
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/19dfd306-a4d4-4d83-bf3b-8b68b3c04112" />
+
+## 樣式有:classList , className ,style 可以做調整
+
+classList :把 className 一個一個抓出來，變成一個 array 回傳   
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/1bfb1b29-6f81-4867-bfbb-02e1cf491628" />
+```
+contains : 尋找是否有包含我們想要的特定 class
+add : 新增 class
+remove : 移除 class
+toggle: 沒有的話新增，有的話移除
+class 也可以當成字串處理，也就是 className ，就會回傳 string
+```
+```
+/*classList
+
+    const node = document.querySelector('.item__child,item1')
+    console.log(node.classList)
+    node.classList.add('sp')
+    console.log(node.classList)
+    node.classList.remove('item1')
+    console.log(node.classList)
+    node.classList.toggle('item1')
+    console.log(node.classList)
+    node.classList.toggle('item1')         //toggle:沒有的話新增，有的話移除
+    console.log(node.classList)
+    */
+```
+```
+    /*className
+
+    const node = document.querySelector('.item__child,item1')
+    console.log(node.className)
+    node.className = 'item__child item1 sp'
+    console.log(node.className)
+    node.style.background = 'yellow'       //style的用法
+    */
+```
+## 屬性: getAttribute() 取得, setAttribute() 設定
+```
+/*改變屬性，取的屬性
+
+    const node = document.querySelector('.item__child,item1')
+    console.log(node.getAttribute('data-value'))
+    node.setAttribute('data-value',3)
+    console.log(node.getAttribute('data-value'))
+    */
+```
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/2e0d47e4-a375-40c4-a006-65196d5fca78" />
+
+## 內容: innerHTML , innerText
+
+innerHTML : 回傳整串 String ,回傳一段 HTML 的純文字
+innerText : 回傳內部文字   
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/e2adf042-7f49-41cb-bdb5-45b5507d1042" />
+```
+// const node = document.querySelector('.item__child,item1')
+    // console.log(node.innerText)
+    // const node = document.querySelector('.item.item1')
+    // console.log(node.innerHTML)                       //回傳一段HTML的純文字
+```
+## template string 直接換行的方法
+```
+const node = document.querySelector('.item.item1')
+    node.innerHTML= `
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    `                                      //template string  "` `"  這樣可以直接換行
+    console.log(node)
+```
+
+## 記帳小程式
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>記帳程式</title>
+</head>
+
+<style>
+    .up{
+        color: red;
+    }
+    .down{
+        color: green;
+    }
+</style>
+
+<body>
+    <h1>記帳程式</h1>
+    <input type="number" name="item" placeholder="品項">
+    <input type="number" name="cost" placeholder="金額">
+    <div class="item">
+        <span>小白菜</span>
+        <span>-30</span>
+    </div>
+    <div class="item">
+        <span>薪水</span>
+        <span>22000</span>
+    </div>
+    <div class="item">
+        <span>狀獎</span>
+        <span>500</span>
+    </div>
+    <div class="item">
+        <span>小白菜</span>
+        <span>-30</span>
+    </div>
+</body>
+
+<script>
+    document.querySelectorAll('.item span:last-child').forEach(node =>{
+        node.setAttribute('data-value', node.innerText);
+        if(Number(node.getAttribute('data-value')) > 0){
+            node.classList.add('up')
+        }else node.classList.add('down')
+    })
+</script>
+</html>
+
+```
