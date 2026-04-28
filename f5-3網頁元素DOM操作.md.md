@@ -262,14 +262,11 @@ const node = document.querySelector('.item.item1')
 
 
 # 《JavaScript 5-3.5 網頁元素 DOM 操作 新增跟刪除 DOM 元素》`記帳小程式`
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/c3ccddc7-7495-49c5-a577-d1c6432a4154" />  
 
-<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/c3ccddc7-7495-49c5-a577-d1c6432a4154" /> 
-
-   
 <img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/96f14407-0875-4e17-b196-3d63ac2d7839" />    
-
-<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/55538f74-c6f6-4d45-a861-97bf22a007be" />    
-<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/12e32aed-c84d-44bd-8290-946fb0b71f0d" />   
+<img width="900" height="auto" alt="image" src="https://github.com/user-attachments/assets/55538f74-c6f6-4d45-a861-97bf22a007be" />    
+<img width="900" height="auto" alt="image" src="https://github.com/user-attachments/assets/12e32aed-c84d-44bd-8290-946fb0b71f0d" />   
 
 ## 記帳小程式
 ```
