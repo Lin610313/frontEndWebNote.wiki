@@ -43,3 +43,11 @@ npm login
 npm publish  ( 上傳到套件庫了指令)
 ```   
 **開發的套件最少要有 package.json 和 index.js (起始檔案)兩個檔案在資料夾裡面**
+
+# 套件
+
+Sass 套件 在 Node.js 專案裡就是用 npm 安裝的 sass    (CSS預處理用的)
+
+## 開發相依套件
+
+`npm install babel --save-dev  `  (轉換js版本)
