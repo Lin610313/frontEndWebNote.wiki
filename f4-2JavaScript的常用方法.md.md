@@ -121,3 +121,71 @@ console. log(intro. includes ('Hello' ))     // js預設
 
 
 [查詢字串 - JavaScript | MDN](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Reference/Global_Objects/String)
+
+
+
+# 《JavaScript 4-2.3常用的 array 方法 Console》(library)
+```
+const favoriteMovies = [
+   ”海街日記”,
+   “刺激1995”,
+   “死仕”,
+   “教父”
+]
+console. log (favoriteMovies)
+```
+### 長度length
+```
+console. log(favoriteMovies. length)
+```
+### 查詢第 N 個元素
+```
+console. log(favoriteMovies[4])
+```
+### 查詢元素在第 N個
+```
+console. log(favoriteMovies. indexOf ('Hello'))
+```
+### 判斷是否為 Array  
+```
+console. log(Array. isArray (123))
+```
+### 新增push()unshift()/删除pop()shift()
+```
+favoriteMovies.push("失速列車”)                (push從後面把東西加進去)
+console. log(favoriteMovies)
+const tailElement = favoriteMovies. pop()     (pop從後面把東西拿出來)
+console. log(tailElement, favoriteMovies)
+favoriteMovies.unshift(')                     (unshift從前面把東西加進去)
+console. log(favoriteMovies)
+const headElement = favoriteMovies. shift()   (shift從前面取出東西)
+console. log(headElement, favoriteMovies)
+```
+<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/636d0516-e655-42a0-a2a8-702373f6423f" />
+
+### 倒過來.reverse()  
+```
+favoriteMovies.reverse()
+console. log(favoriteMovies)
+```
+### 排序sort(),utf8萬國碼排序所以中文排的可能會不一樣
+```
+favoriteMovies.sort()
+console. log(favoriteMovies)
+const loveMovies = favoriteMovies
+console. log (loveMovies)
+loveMovies.pop ()
+console. log("loveMovies", loveMovies)
+console. log("favoriteMovies", favoriteMovies)      因為他們倆個是共用的所以兩個會一起修改，所以下面pass by reference會是true
+```
+### pass by reference
+```
+console. log (loveMovies == favoriteMovies)   (true)
+```
+
+<img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/e5d7ab74-e166-4cd4-9ab4-9050fdf4c519" />
+
+
+
+
+
