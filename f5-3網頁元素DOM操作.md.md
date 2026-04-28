@@ -118,10 +118,10 @@ item1 後面「所有」item
 
 ## Node v.s. Element
 
-Node會連中間的文字(task1)都選取進來   
-`<div class="item__child item1">task1</div>`
+Node會連中間的文字(task1)都選取進來      
+`<div class="item__child item1">task1</div>`   
 
-Element的話是整條都是`<div class="item__child item1">task1</div>`
+Element的話是整條都是`<div class="item__child item1">task1</div>`   
 <img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/e5292621-4682-46c7-aad3-ccb5b27e5e6b" />
 
 ## 程式碼
@@ -134,8 +134,9 @@ Element的話是整條都是`<div class="item__child item1">task1</div>`
 
 ## 樣式有:classList , className ,style 可以做調整
 
-classList :把 className 一個一個抓出來，變成一個 array 回傳   
-<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/1bfb1b29-6f81-4867-bfbb-02e1cf491628" />
+`classList :把 className 一個一個抓出來，變成一個 array 回傳  `      
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/1bfb1b29-6f81-4867-bfbb-02e1cf491628" />    
+
 ```
 contains : 尋找是否有包含我們想要的特定 class
 add : 新增 class
@@ -177,19 +178,22 @@ class 也可以當成字串處理，也就是 className ，就會回傳 string
     node.setAttribute('data-value',3)
     console.log(node.getAttribute('data-value'))
     */
-```
+```    
 <img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/2e0d47e4-a375-40c4-a006-65196d5fca78" />
 
 ## 內容: innerHTML , innerText
 
-innerHTML : 回傳整串 String ,回傳一段 HTML 的純文字
-innerText : 回傳內部文字   
-<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/e2adf042-7f49-41cb-bdb5-45b5507d1042" />
+* innerHTML : 回傳整串 String ,回傳一段 HTML 的純文字   
+* innerText : 回傳內部文字
+
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/e2adf042-7f49-41cb-bdb5-45b5507d1042" />   
+ 
 ```
 // const node = document.querySelector('.item__child,item1')
     // console.log(node.innerText)
     // const node = document.querySelector('.item.item1')
     // console.log(node.innerHTML)                       //回傳一段HTML的純文字
+
 ```
 ## template string 直接換行的方法
 ```
@@ -255,3 +259,81 @@ const node = document.querySelector('.item.item1')
 </html>
 
 ```
+
+
+# 《JavaScript 5-3.5 網頁元素 DOM 操作 新增跟刪除 DOM 元素》`記帳小程式`
+
+<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/c3ccddc7-7495-49c5-a577-d1c6432a4154" /> 
+
+   
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/96f14407-0875-4e17-b196-3d63ac2d7839" />    
+
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/55538f74-c6f6-4d45-a861-97bf22a007be" />    
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/12e32aed-c84d-44bd-8290-946fb0b71f0d" />   
+
+## 記帳小程式
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>記帳程式</title>
+</head>
+
+<style>
+    .up{
+        color: red;
+    }
+    .down{
+        color: green;
+    }
+</style>
+
+<body>
+    <h1>記帳程式</h1>
+    <input type="number" name="item" placeholder="品項">
+    <input type="number" name="cost" placeholder="金額">
+    <div class="container">
+        <div class="item">
+            <span>小白菜</span>
+            <span>-30</span>
+        </div>
+        <div class="item">
+            <span>薪水</span>
+            <span>22000</span>
+        </div>
+        <div class="item">
+            <span>狀獎</span>
+            <span>500</span>
+        </div>
+        <div class="item">
+            <span>小白菜</span>
+            <span>-30</span>
+        </div>
+    </div>
+</body>
+
+<script>
+    document.querySelectorAll('.item span:last-child').forEach(node =>{
+        node.setAttribute('data-value', node.innerText);
+
+        if(Number(node.getAttribute('data-value')) > 0){
+            node.classList.add('up')
+        }else node.classList.add('down')
+    })
+
+    const node = document.querySelector('.container');
+    const newEle = document.createElement('div');
+     newEle.innerHTML = `
+        <span>青江菜</span>
+        <span class="down">-40</span>
+    `
+    node.appendChild(newEle);
+</script>
+</html>
+```
+
+
+
+
