@@ -99,7 +99,7 @@ git commit  :  沒寫的話會全部打包成一個版本
 ```
 分支連起來的時候會有衝突, ` * `  是分支的地方        
 ```
-**可以直接在 git 圖形介面 creat new branch 也就是開新的分支**
+**可以直接在 git 圖形介面 creat new branch 也就是開新的分支**    
 <img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/53b7eec1-2a3c-4ef4-8077-16e2374ab09e" />
 
 **要切換分支必須當前分支都 commit 才可以切換， git status 不能有檔案**
@@ -117,9 +117,11 @@ git commit  :  沒寫的話會全部打包成一個版本
 # Git push &&  pull
 
 到 Github 的 code 然後 clone 網址    
+
 <img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/ca5190b1-0056-4988-8625-9509fbd8a180" />
 
 在git bash裡面 輸入git clone複製的網址    
+
 <img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/fc6e038e-1b1a-48ba-9083-766f81433444" />
 
 Git 的 issues 會寫下專案開發那些新功能，或是解決了什麼問題都會寫在 issues
