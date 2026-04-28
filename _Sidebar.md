@@ -39,7 +39,7 @@
 *[5-4命令列指令與應用](f5-4命令列指令與應用.md)  
 *[5-5NPM 套件管理工具](f5-5NPM套件管理工具.md)  
 *[5-6使用 Git 進行版本控制](f5-6使用Git進行版本控制.md) 
-*[axios.get取得資料詳細用法]()
+*[axios.get取得資料詳細用法](axiosGet取得資料詳細用法.md)
 
 ## [6物件導向程式設計](https://github.com/Lin610313/frontEndWebNote/wiki/6%E7%89%A9%E4%BB%B6%E5%B0%8E%E5%90%91%E7%A8%8B%E5%BC%8F%E8%A8%AD%E8%A8%88OOP)
 
