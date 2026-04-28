@@ -42,3 +42,82 @@ console. log(bar. toFixed(5))      ==123.45000 小數點後第幾位，5就�
 ```
 
 <img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/ff88da4a-48d4-4f96-b52b-94234037b6d4" />
+
+
+
+# 《JavaScript 4-2.2常用的 String方法 Console》(library)
+
+## 命名方式
+```
+駝峰式: firstName (js)
+snake case: first_name  (python)
+```
+## 跳脫字元
+要用到的符號被用過了，要用跳脫字元告訴電腦
+```
+\n 換行
+\t Tab
+```
+```
+console.log(‘I am “piper”.‘)
+console.log(“I am \“piper\”.”)
+```
+
+### template string模板化字串
+
+`  ……${變數 }${ }${ }……${ }   `
+
+將反折號   `   放在開頭結尾，負責處理變數和常數混合的問題    
+<img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/7af1b29d-03e5-4309-87ca-8cc41fddd989" />
+
+```
+const intro = `Hi! ${firstName} ${lastName} is from ${department} `
+console.log(intro)   印出上面的東東
+```
+
+### 大小寫 (全部改成大小寫)toUpperCase,toLowerCase
+```
+console.log(intro.toUpperCase())
+console.log(intro.toLowerCase())
+```
+### 查詢字的位置 (從0開始,顯示數字) 通常找第一次出現的字indexOf, lastIndexOf
+```
+console.log(intro. indexOf('Tom'))
+console. log(intro. indexOf ('!'))
+console. log(intro. indexOf('?'))    (找不到會變成負的)
+console. log(intro. lastIndex0f('i'))   (找最後面出現的字)
+```
+### 查詢位置的字(顯示字)  charAt
+```
+character
+console.log(intro.charAt(2))
+console. log(intro.charAt(5))
+```
+### 子字串: substring      slice
+```
+console. log(intro. length)
+console. log(intro.slice(3, 5))       // 含頭不含尾
+console.log(intro.slice(4, 7))       // 含頭不含尾7會沒有
+console. log(intro.slice(0, -1))     //-1是從後面數回來的第一個
+console. log(intro. slice(-2))
+console.log(intro.slice(0, 3))
+```
+### 切割split
+```
+console. log(intro. split(' ') )   //切空格的地方，變成array
+console. log(intro. split('!') )
+console.log(intro.split('Tom'))
+```
+### 替換replace
+```
+console. log(intro. replace('!', '?'))
+```
+### 包含單字indexOf,includes
+```
+console.log(intro. indexOf('Hello") >= 0)    // >=0就會是有這個字
+console. log(intro. includes ('Hello' ))     // js預設
+```
+<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/35f2cbbd-f043-4604-821b-8e333da45fcf" />
+
+
+[查詢字串 - JavaScript | MDN](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Reference/Global_Objects/String)
