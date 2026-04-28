@@ -333,4 +333,60 @@ const node = document.querySelector('.item.item1')
 
 
 
+# 《JavaScript 5-3.6 網頁元素 DOM 操作 JavaScript Event 機制》 `記帳小程式,監聽器`    
+<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/3468e036-5f73-49a4-9ae9-249a860ee37c" />    
 
+## addEventListener加一個事件監聽器
+
+`預設在 addEventListener 裡面 callback function 的第一個參數，都會是 event object 的資訊`   
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/1a28eb87-6b50-42de-b5ce-1d974946b812" />   
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/28256407-9890-42a2-8350-5fb7806885ed" />   
+<img width="900" height="auto" alt="image" src="https://github.com/user-attachments/assets/db6f0e7b-0c47-4788-873f-0e8a60097117" />   
+
+##  記帳小程式
+```
+ /*document.querySelector('.item span:last-child').addEventListener('click',(evt)=>{
+        console.log(evt.target)
+        evt.stopPropagation();
+    })
+    document.querySelector('.item').addEventListener('click',(evt)=>{console.log('test')})
+    */
+
+   /*
+   document.querySelectorAll('.btn.delete').forEach(ele =>
+        ele.addEventListener('click',()=>{console.log('test')})
+    )
+        */
+
+    document.querySelector('.container').addEventListener('click',(evt)=>{
+        if(evt.target.classList.contains('delete')){
+            evt.target.parentNode.parentNode.removeChild(evt.target.parentNode);
+        }
+    })
+```
+
+
+
+# 《JavaScript 5-3.7 網頁元素 DOM 操作 事件種類》`記帳小程式`
+```
+  // ${inputs[1].value > 0 ? 'up':'down'   ,條件判斷 ? 條件成立(True)時的值 : 條件不成立(False)時的值
+```
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/ef04d03b-5998-430a-9bbb-bd61cf3d5a78" />
+
+### 滑鼠點擊
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/17f56e66-6f95-488d-bd18-320f9f7a7b19" />
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/ab945e8b-dd1f-4346-9abe-821d01b11a95" />
+
+```
+click可以分解成mousedown,mouseup 
+mouseover (滑過去沒有點擊)可以分解成 mouseenter, mouseleave
+```
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/fbe61b0b-a63e-4414-97fa-ef2bfa345e6f" />
+
+### 鍵盤偵測
+
+* keypress:會連續偵測
+* keyup , keydown:會分段偵測
+
+## 視窗之類的變動
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/363ae7cd-e0ec-4e2a-8d12-c300dcf07cb2" />
