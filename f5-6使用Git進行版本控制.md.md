@@ -54,3 +54,53 @@ git config
 * config 是關於git的設定資料
 * Branches 分支
 * hooks 自動化部屬會用到
+
+
+
+# 《JavaScript 5-6.5-9 git基本觀念與命令列操作》修改 && 分支 (Branch) && 合併 && 暫存
+
+* branch（分支）才是「分支」
+* merge（合併）不是分支，是一個「動作」
+ 
+* git  status  :  查看所有檔案狀態
+* git add 加上檔名  :  要加進去 Staging area 的檔案
+
+如果一次要add很多東西的話用 `  git add .   ` 就可以一次將 Staging area 的所有東西上傳
+
+git commit  :  沒寫的話會全部打包成一個版本
+
+然後會進入 VI 的編輯器，因為沒寫 commit 要加上什麼訊息，要求輸入 commit 的 message
+
+### VI 的編輯器
+按 i 進入編輯模式 ， 按`  :w ` 存檔
+離開 VI 的方式  按 esc 然後` :q`
+有更動的話會需要儲存 輸入 ` :q!  ` 就可以離開
+
+* git commit -m  “  (內容什麼都可以)     “          //表示要加入message
+* git log  :  會記錄commit的資訊
+* staging 是集貨區
+* report 是儲存區
+* commit 是把staging的東西打包放進 repport
+
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/4f22539e-9e4b-4abf-b6ce-b096aa3df733" />
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/79fba6e1-27f9-434e-bbdb-6cdb4bce420c" />
+
+
+## 分支方式
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/fe7bc002-2af3-46b6-887e-ef693b0bafc4" />
+
+## 合併
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/541556a1-0e63-4295-ab61-20606bc64470" />
+
+## no fast forward 想要有分支，不要快轉合併，就要用  `$ git merge --no-ff`
+
+不然會直接連起來     
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/01ff890b-3fe2-415a-a53c-7370f1f02f45" />
+```
+分支連起來的時候會有衝突, ` * `  是分支的地方        
+```
+**可以直接在 git 圖形介面 creat new branch 也就是開新的分支**
+<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/53b7eec1-2a3c-4ef4-8077-16e2374ab09e" />
+
+**要切換分支必須當前分支都 commit 才可以切換， git status 不能有檔案**
+**但如果還沒設計完又必須要切到別的分支的話，就會用到暫存**
