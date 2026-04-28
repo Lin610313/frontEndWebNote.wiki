@@ -37,6 +37,14 @@ false && false => false
 
 
 
+# 《JavaScript 4-3.5.6 switch 用法》= , == , ===  差別
 
+## switch 用法
+<img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/8cfe4afc-a263-46c6-a937-c46d1138f923" />
 
+##  = , == , ===  差別
+
+儘量寫 ` === `才不會因為型別與值不一樣產生錯誤
+
+<img width="800" height="auto" alt="image" src="https://github.com/user-attachments/assets/bdcca0b2-dd17-42a8-919e-4ddd54d425c8" />
 
