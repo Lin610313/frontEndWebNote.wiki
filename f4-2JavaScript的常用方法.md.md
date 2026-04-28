@@ -193,7 +193,7 @@ console. log (loveMovies == favoriteMovies)   (true)
 <img width="450" height="auto" alt="image" src="https://github.com/user-attachments/assets/cfcaac43-3053-4c34-9bc2-e3daf0787e51" />
 
 const可以更改object裡面的值，但不能整個換掉，let可以    
-<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/d753deac-64f1-4693-b331-9a52adb16f45" />
-<img width="700" height="auto" alt="image" src="https://github.com/user-attachments/assets/409b55a3-13f9-4c73-87dc-eb46e226ed21" />
+<img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/d753deac-64f1-4693-b331-9a52adb16f45" />
+<img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/409b55a3-13f9-4c73-87dc-eb46e226ed21" />
 
 
