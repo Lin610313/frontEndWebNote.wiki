@@ -9,6 +9,8 @@
 
 第8章
 ### 排版（Prettier + ESLint + 自動修復）
-[Prettier 套件 - 自動整理程式碼格式](https://hackmd.io/@Heidi-Liu/note-prettier)
+* Prettier 最主要是幫助我們統一程式碼風格
+* ESLint 則是幫助我們統一程式碼的品質
+[Prettier 套件 - 自動整理程式碼格式](https://hackmd.io/@Heidi-Liu/note-prettier)     
 [Prettier](https://israynotarray.com/javascript/20231031/1586150719/)
 
