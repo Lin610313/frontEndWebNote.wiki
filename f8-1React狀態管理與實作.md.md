@@ -58,7 +58,8 @@ npx degit reduxjs/redux-templates/packages/vite-template-redux redux-app     �
 
 
 
-# 《JavaScript 8-1.5 全域狀態管理套件 React recoil》進階   (待研究，版本問題，跟老師教的完全不一樣)
+# 《JavaScript 8-1.5 全域狀態管理套件 React recoil》進階   
+(待研究，版本問題，跟老師教的完全不一樣)
 
 不需要將 context 包在最外層， recoil 只要包裝一次，包在最外面管理的全域 state 的地方，也就是最大的 container ，
 裡面的 atom 只要配置在想要的位置就可以使用，這樣就不用一直疊加 context api
